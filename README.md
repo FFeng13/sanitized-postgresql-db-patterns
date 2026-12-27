@@ -1,6 +1,6 @@
 # Sanitized Database Engineering Sample
 
-**Review state:** draft prepared for owner review; no remote repository has been created.
+**Publication:** Owner-approved public sample: [sanitized-postgresql-db-patterns](https://github.com/FFeng13/sanitized-postgresql-db-patterns).
 
 ## Disclosure
 
